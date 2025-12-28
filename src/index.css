@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+*{
+  margin: 20;
+  padding: 20;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: #fff;
+  /* overflow: hidden; */
+}
+
+#tasklist::-webkit-scrollbar{
+  display: none;
+}
